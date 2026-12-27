@@ -1,0 +1,23 @@
+# Secrets & environment files (never commit)
+**/.env
+**/.env.*
+Cranium/NeoCortex/_secrets/*
+!Cranium/NeoCortex/_secrets/.gitkeep
+
+# Local rebuildable BloodDB binaries
+**/*.bdb
+**/*.bdb-*
+Cranium/Brainstem/db/*
+!Cranium/Brainstem/db/.gitkeep
+
+# Local OAuth tokens & credentials
+Cranium/Brainstem/auth/*
+!Cranium/Brainstem/auth/.gitkeep
+
+# OS, logs, build artifacts
+.DS_Store
+Thumbs.db
+*.log
+node_modules/
+dist/
+build/
